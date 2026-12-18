@@ -1,6 +1,6 @@
 context:
   name: scaleway-cli
-  version: "2.68.0"
+  version: "2.69.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/scaleway/scaleway-cli/archive/refs/tags/v${{ version }}.zip
-  sha256: 426422052a39e5ed02845bbf2f3b56f36de6a531f19aa76fa6becb2a9c94d3f5
+  sha256: 53c2482fd77f4da28326f82202da765f9614c926c1108b309a87dfaadf33c5e2
 
 build:
   number: 0
